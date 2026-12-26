@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://drsherazmalik.comthe subpath of your site, e.g. /blog/. Leave blank for root/sitemap.xml
