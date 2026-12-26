@@ -6,7 +6,7 @@ scholar_userid: 06DYNFsAAAAJ # your Google Scholar ID
 linkedin_username: dr-sheraz-ahmad-malik # your LinkedIn username
 orcid_id: 0000-0001-5123-952X # your ORCID ID
 
-custom_social: # custom social link (e.g., university profile)
-  logo: https://kocaeli.edu.tr # icon URL (or upload a logo to assets/img/ and use /assets/img/logo.png)
+custom_social: # custom social link (university profile)
+  logo: https://kocaeli.edu.tr # actual image file (.ico, .png, .svg, or .jpg)
   title: Kocaeli University
   url: https://kocaeli.edu.tr
