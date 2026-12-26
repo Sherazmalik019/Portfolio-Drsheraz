@@ -6,7 +6,7 @@ subtitle: <a href="https://kocaeli.edu.tr">Department of Environmental Engineeri
 
 profile:
   align: right
-  image: sheraz.jpg # change to sheraz.png if your file ends in .png
+  image: sheraz.jpg.jpeg 
   image_circular: true
 
   more_info: >
