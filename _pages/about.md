@@ -2,16 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Department of Environmental Engineering</a>. Kocaeli University, Izmit, Kocaeli, Türkiye. Contacts. Motto. Etc.
+subtitle: <a href="https://kocaeli.edu.tr">Department of Environmental Engineering</a>. Kocaeli University, Izmit, Kocaeli, Türkiye
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: true # crops the image to make it circular
+  image: your_uploaded_filename.jpg # replace prof_pic.jpg with your exact filename
+  image_circular: true
   more_info: >
-    <p>555 02623513287</p>
-    <p>123 Kocaeli University,  Türkiye</p>
-    <p>Your Izmit, Kocaeli 12345</p>
+    <p>+90 (262) 351 32 87</p>
+    <p>Kocaeli University, Umuttepe Campus</p>
+    <p>41001 İzmit, Kocaeli, Türkiye</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -31,4 +31,4 @@ I am an educator, researcher, and passionate advocate for scientific innovation 
 
 Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [[Liknedin]([https://jpswalsh.github.io/academicons/](https://www.linkedin.com/in/dr-sheraz-ahmad-malik/))](https://www.linkedin.com/in/dr-sheraz-ahmad-malik/), https://scholar.google.com/citations?user=06DYNFsAAAAJ&hl=en.
+Link to your social media connections, too. This theme is set up to use  (https://www.linkedin.com/in/dr-sheraz-ahmad-malik/))](https://www.linkedin.com/in/dr-sheraz-ahmad-malik/), https://scholar.google.com/citations?user=06DYNFsAAAAJ&hl=en.
