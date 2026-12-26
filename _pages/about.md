@@ -28,8 +28,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an educator, researcher, and passionate advocate for scientific innovation and positive societal change. With a strong academic foundation in electrochemistry, materials science, nanotechnology, and environmental engineering, my research focuses on advancing sustainable technologies, biomass valorization, resource recovery, and innovative environmental solutions.eyond academia, I firmly believe in the transformative power of education, collaboration, and collective action. Guided by the values of peace, compassion, humanity, and sustainability, I am committed to contributing to a more inclusive, innovative, and environmentally responsible world. Let's connect, collaborate, and transform scientific ideas into sustainable solutions for a better future. Link to your favorite (https://avesis.kocaeli.edu.tr/researcher).
+I am an educator, researcher, and passionate advocate for scientific innovation and positive societal change. With a strong academic foundation in electrochemistry, materials science, nanotechnology, and environmental engineering, my research focuses on advancing sustainable technologies, biomass valorization, resource recovery, and innovative environmental solutions.eyond academia, I firmly believe in the transformative power of education, collaboration, and collective action. Guided by the values of peace, compassion, humanity, and sustainability, I am committed to contributing to a more inclusive, innovative, and environmentally responsible world. Let's connect, collaborate, and transform scientific ideas into sustainable solutions for a better future.
 
 
 
- (https://www.linkedin.com/in/dr-sheraz-ahmad-malik/))](https://www.linkedin.com/in/dr-sheraz-ahmad-malik/), https://scholar.google.com/citations?user=06DYNFsAAAAJ&hl=en.
+ (https://www.linkedin.com/in/dr-sheraz-ahmad-malik/), https://scholar.google.com/citations?user=06DYNFsAAAAJ&hl=en.
