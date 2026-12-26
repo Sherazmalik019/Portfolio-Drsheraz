@@ -1,12 +1,12 @@
 
 
-email: muhammad.ahmad@kocaeli.edu.tr  
-inspirehep_id: 1010907  
-scholar_userid: 06DYNFsAAAAJ 
+email: muhammad.ahmad@kocaeli.edu.tr # your email address
+inspirehep_id: 1010907 # InspireHEP author ID
+scholar_userid: 06DYNFsAAAAJ # your Google Scholar ID
+linkedin_username: dr-sheraz-ahmad-malik # your LinkedIn username
+orcid_id: 0000-0001-5123-952X # your ORCID ID
 
-
-
-  
-  title: https://www.linkedin.com/in/dr-sheraz-ahmad-malik/
-  url: https://www.kocaeli.edu.tr/en
-  orcid_id: 0000-0001-5123-952X
+custom_social: # custom social link (e.g., university profile)
+  logo: https://kocaeli.edu.tr # icon URL (or upload a logo to assets/img/ and use /assets/img/logo.png)
+  title: Kocaeli University
+  url: https://kocaeli.edu.tr
