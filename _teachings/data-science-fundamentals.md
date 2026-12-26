@@ -1,13 +1,13 @@
 ---
 layout: course
-title: Data Science Fundamentals
-description: This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.
-instructor: Prof. Data
-year: 2024
-term: Spring
+title: Environmental Remediation
+description: is to introduce fourth-year environmental engineering students to the theory and practice ofsoil and groundwater pollution remediation at an introductory level.
+instructor: Muhammad Sheraz Ahmad
+year: 2026
+term: Fall
 location: Science Building, Room 202
-time: Mondays and Wednesdays, 2:00-3:30 PM
-course_id: data-science-fundamentals
+time: Wednesdays, 2:00-4:30 PM
+course_id: CEV423
 schedule:
   - week: 1
     date: Feb 5
