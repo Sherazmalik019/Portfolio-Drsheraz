@@ -41,7 +41,7 @@ schedule:
 
   - week: 4
     date: Sept 26
-    topic: : Ultraviolet visible region (UV Vis) spectrophotometer
+    topic: Ultraviolet visible region (UV Vis) spectrophotometer
     description: Tree-based methods, ensemble learning, and feature importance.
     materials:
       - name: Lecture Notes
