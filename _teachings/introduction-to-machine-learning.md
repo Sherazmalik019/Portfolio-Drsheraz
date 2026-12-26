@@ -1,13 +1,13 @@
 ---
 layout: course
-title: Introduction to Machine Learning
+title: Instrumental Analysis
 description: This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.
-instructor: Prof. Example
-year: 2023
+instructor: Muhammad Sheraz Ahmad
+year: 2026
 term: Fall
-location: Main Campus, Room 301
+location: Main Campus, Room 2052
 time: Tuesdays and Thursdays, 10:00-11:30 AM
-course_id: intro-machine-learning
+course_id: CEV504
 schedule:
   - week: 1
     date: Sept 5
@@ -21,7 +21,7 @@ schedule:
 
   - week: 2
     date: Sept 12
-    topic: Linear Regression
+    topic: Introduction to instrumental analysis methods
     description: Introduction to linear regression, gradient descent, and model evaluation.
     materials:
       - name: Lecture Notes
@@ -31,7 +31,7 @@ schedule:
 
   - week: 3
     date: Sept 19
-    topic: Classification
+    topic: Sampling and preparation methods
     description: Logistic regression, decision boundaries, and multi-class classification.
     materials:
       - name: Lecture Notes
@@ -41,7 +41,7 @@ schedule:
 
   - week: 4
     date: Sept 26
-    topic: Decision Trees and Random Forests
+    topic: : Ultraviolet-visible region (UV-Vis) spectrophotometer
     description: Tree-based methods, ensemble learning, and feature importance.
     materials:
       - name: Lecture Notes
