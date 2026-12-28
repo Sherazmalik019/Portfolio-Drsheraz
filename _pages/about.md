@@ -32,4 +32,4 @@ I am an educator, researcher, and passionate advocate for scientific innovation 
 
 
 
- (https://www.linkedin.com/in/dr-sheraz-ahmad-malik/), https://scholar.google.com/citations?user=06DYNFsAAAAJ&hl=en.
+ 
