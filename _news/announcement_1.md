@@ -5,4 +5,4 @@ inline: true
 related_posts: true
 ---
 
-New Publication (Polymer Engineering & Science).
+New Publication in Polymer Engineering & Science.
