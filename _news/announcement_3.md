@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2026-12-25 
+date: 2026-09-15 
 inline: true
 related_posts: true
 ---
 
-New Publication! :sparkles: :happy:
+New Publication! :sparkles: :😊:
