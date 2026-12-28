@@ -1,7 +1,7 @@
 ---
 layout: post
 title: New Year Celebration
-date: 2026-12-29 11🕦:00-0400
+date: 2026-12-29 
 inline: false
 related_posts: false
 ---
