@@ -5,4 +5,4 @@ inline: true
 related_posts: true
 ---
 
-New Publication! :sparkles: :😊:
+New Publication (Water, Air, & Soil Pollution)
