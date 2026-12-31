@@ -1,11 +1,11 @@
 
 
-email: muhammad.ahmad@kocaeli.edu.tr
+# email: muhammad.ahmad@kocaeli.edu.tr
 scholar_userid: 06DYNFsAAAAJ
 linkedin_username: dr-sheraz-ahmad-malik
 orcid_id: 0000-0001-5123-952X
 
-custom_social:  custom social link (university profile)
-  logo: https://kocaeli.edu.tr  actual image file (.ico, .png, .svg, or .jpg)
+custom_social:  # custom social link (university profile)
+  logo: https://kocaeli.edu.tr  # actual image file (.ico, .png, .svg, or .jpg)
   title: Kocaeli University
   url: https://kocaeli.edu.tr
