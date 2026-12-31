@@ -1,8 +1,8 @@
 
 
-name: Muhammad Sheraz Ahmad
-position: Assistant Professor
-affiliation: Department of Environmental Engineering, Kocaeli University, Türkiye
-email: muhammad.ahmad@kocaeli.edu.tr
-orcid_id: 0000-0001-5123-952X
-scopus_id: "57207358161"
+- name: email
+  value: muhammad.ahmad@kocaeli.edu.tr
+- name: orcid_id
+  value: 0000-0001-5123-952X
+- name: scopus_id
+  value: "57207358161"
